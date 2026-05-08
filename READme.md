@@ -163,4 +163,3 @@ Batch predictions were run on all 1,000 test samples. The 5 most representative 
 | CUDA          | 12.1                     |
 
 ---
-REPO LINK: https://github.com/Ehmad-7/sentiment-analysis-with-BERT.git
